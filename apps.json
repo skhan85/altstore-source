@@ -163,6 +163,20 @@
       "tintColor": "30D158",
       "versions": [
         {
+          "version": "tvos-bob-v3.6.0-fork.f3518d1.cf16e59",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/skhan85/NuvioTV/releases/download/tvos-bob-v3.6.0-fork.f3518d1.cf16e59/NuvioTV-3.6.0-fork.ipa",
+          "size": 128925731,
+          "localizedDescription": "NuvioTV built from bobsupra/NuvioTVOS@f3518d10cfa1a50e5a4485738d96b414ee301b2d (main) with fork patches:\n- 0001-infuse-and-player.patch\n- 0002-home-library-and-browse.patch\n- 0003-detail-page.patch\n- 0004-tmdb-and-built-in-key.patch\n- 0005-search.patch\n- 0006-profiles.patch\n- 0007-settings-screen.patch\n- 0008-sync-and-trakt.patch\n- 0009-appearance.patch"
+        },
+        {
+          "version": "tvos-bob-v3.6.0-fork.d520b6d.a4cc497",
+          "date": "2026-12-21",
+          "downloadURL": "https://github.com/skhan85/NuvioTV/releases/download/tvos-bob-v3.6.0-fork.d520b6d.a4cc497/NuvioTV-3.6.0-fork.ipa",
+          "size": 128956272,
+          "localizedDescription": "NuvioTV built from bobsupra/NuvioTVOS@d520b6d462d2ff325b5c6b3a8a94130e87cc4388 (main) with fork patches:\n- 0001-infuse-and-player.patch\n- 0002-home-library-and-browse.patch\n- 0003-detail-page.patch\n- 0004-tmdb-and-built-in-key.patch\n- 0005-search.patch\n- 0006-profiles.patch\n- 0007-settings-screen.patch\n- 0008-sync-and-trakt.patch\n- 0009-appearance.patch"
+        },
+        {
           "version": "tvos-bob-v3.6.0-fork.9eab23b.aad4c66",
           "date": "2026-12-21",
           "downloadURL": "https://github.com/skhan85/NuvioTV/releases/download/tvos-bob-v3.6.0-fork.9eab23b.aad4c66/NuvioTV-3.6.0-fork.ipa",
@@ -217,20 +231,6 @@
           "downloadURL": "https://github.com/skhan85/NuvioTV/releases/download/tvos-bob-v3.5.8-fork.a6c003c.c86fc68/NuvioTV-3.5.8-fork.ipa",
           "size": 127691578,
           "localizedDescription": "NuvioTV built from bobsupra/NuvioTVOS@a6c003c1149a9852aef849165fef00983a41a558 (main) with fork patches:\n- 0001-infuse-and-player.patch\n- 0002-home-library-and-browse.patch\n- 0003-detail-page.patch\n- 0004-tmdb-and-built-in-key.patch\n- 0005-search.patch\n- 0006-profiles.patch\n- 0007-settings-screen.patch\n- 0008-sync-and-trakt.patch\n- 0009-appearance.patch"
-        },
-        {
-          "version": "tvos-bob-v3.5.8-fork.5482764.450bc1b",
-          "date": "2026-12-17",
-          "downloadURL": "https://github.com/skhan85/NuvioTV/releases/download/tvos-bob-v3.5.8-fork.5482764.450bc1b/NuvioTV-3.5.8-fork.ipa",
-          "size": 126070521,
-          "localizedDescription": "NuvioTV built from bobsupra/NuvioTVOS@5482764f37db6b73f7328c5e17515624985c9e7c (main) with fork patches:\n- 0001-infuse-and-player.patch\n- 0002-home-library-and-browse.patch\n- 0003-detail-page.patch\n- 0004-tmdb-and-built-in-key.patch\n- 0005-search.patch\n- 0006-profiles.patch\n- 0007-settings-screen.patch\n- 0008-sync-and-trakt.patch\n- 0009-appearance.patch"
-        },
-        {
-          "version": "tvos-bob-v3.5.8-fork.5433ccc.25855bd",
-          "date": "2026-12-18",
-          "downloadURL": "https://github.com/skhan85/NuvioTV/releases/download/tvos-bob-v3.5.8-fork.5433ccc.25855bd/NuvioTV-3.5.8-fork.ipa",
-          "size": 126976196,
-          "localizedDescription": "NuvioTV built from bobsupra/NuvioTVOS@5433ccc205be7e2ca51b63ad2cb196bacaff70a0 (main) with fork patches:\n- 0001-infuse-and-player.patch\n- 0002-home-library-and-browse.patch\n- 0003-detail-page.patch\n- 0004-tmdb-and-built-in-key.patch\n- 0005-search.patch\n- 0006-profiles.patch\n- 0007-settings-screen.patch\n- 0008-sync-and-trakt.patch\n- 0009-appearance.patch"
         }
       ]
     },
