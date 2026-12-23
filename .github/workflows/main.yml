@@ -76,19 +76,34 @@ jobs:
                   print(f"Skipping {cfg['repo']}: {e}")
                   continue
 
+              # Newest published first. GitHub lists releases by creation time, which two builds
+              # can share (and pre-releases are older builds set aside), so sort by publish time
+              # and skip drafts and pre-releases.
+              releases = [r for r in releases if not r.get("draft") and not r.get("prerelease")]
+              releases.sort(key=lambda r: r.get("published_at") or "", reverse=True)
+
               versions = []
               for rel in releases:
-                  if rel.get("draft"):
-                      continue
                   ipa = next((a for a in rel.get("assets", []) if a["name"].endswith(".ipa")), None)
                   if not ipa:
                       continue
+                  tag = rel["tag_name"]
+                  if tag.startswith("build-"):
+                      version = tag  # build-608, build-609, ... already sort correctly
+                  else:
+                      # Tags like 1.1.0-beta.10-infuse.<sha>.<hash> don't compare as versions
+                      # ("beta.10" sorts before "beta.9"), so the store saw no update. Use the
+                      # publish time instead: 2026.12.23.0837 always grows. The tag stays in the
+                      # description.
+                      p = rel["published_at"]
+                      version = f"{p[0:4]}.{p[5:7]}.{p[8:10]}.{p[11:13]}{p[14:16]}"
+                  notes = (rel.get("body") or "").strip()
                   versions.append({
-                      "version": rel["tag_name"].lstrip("v"),
+                      "version": version,
                       "date": rel["published_at"][:10],
                       "downloadURL": ipa["browser_download_url"],
                       "size": ipa["size"],
-                      "localizedDescription": (rel.get("body") or "").strip()[:500],
+                      "localizedDescription": f"Build {tag}\n\n{notes}"[:500],
                   })
 
               if versions:
