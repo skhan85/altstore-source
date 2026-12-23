@@ -20,9 +20,24 @@ jobs:
       - name: Build apps.json from GitHub Releases
         env:
           GH_TOKEN: ${{ github.token }}
+          # Optional: phone notification when a new build of an app installed through BariStore
+          # appears. NTFY_URL is the full topic address (https://<ntfy server>/<topic>);
+          # NTFY_TOKEN only if the topic needs a login. Without NTFY_URL nothing is sent.
+          NTFY_URL: ${{ secrets.NTFY_URL }}
+          NTFY_TOKEN: ${{ secrets.NTFY_TOKEN }}
         run: |
           python3 - <<'EOF'
           import json, os, urllib.request
+
+          # Apps installed through BariStore, which has no automatic updates: announce new builds.
+          NOTIFY = {"Nuvio Mobile", "Khan Weather"}
+
+          try:
+              with open("apps.json") as f:
+                  previous = {a["name"]: (a.get("versions") or [{}])[0].get("version")
+                              for a in json.load(f).get("apps", [])}
+          except Exception:
+              previous = None  # first run or unreadable: announce nothing
 
           REPOS = [
               {
@@ -126,6 +141,33 @@ jobs:
 
           with open("apps.json", "w") as f:
               json.dump(source, f, indent=2)
+
+          ntfy_url = os.environ.get("NTFY_URL", "").strip()
+          if ntfy_url and previous is not None:
+              for app in apps:
+                  if app["name"] not in NOTIFY or not app["versions"]:
+                      continue
+                  newest = app["versions"][0]
+                  old = previous.get(app["name"])
+                  if old is None or newest["version"] == old:
+                      continue
+                  tag = newest["localizedDescription"].split("\n", 1)[0].removeprefix("Build ")
+                  repo = next(c["repo"] for c in REPOS if c["name"] == app["name"])
+                  ntfy_headers = {
+                      "Title": f"{app['name']} update ready",
+                      "Tags": "iphone,arrow_down",
+                      "Click": f"https://github.com/{repo}/releases/tag/{tag}",
+                  }
+                  token = os.environ.get("NTFY_TOKEN", "").strip()
+                  if token:
+                      ntfy_headers["Authorization"] = f"Bearer {token}"
+                  body = f"{tag}\nOpen BariStore and tap Update.".encode()
+                  try:
+                      urllib.request.urlopen(urllib.request.Request(
+                          ntfy_url, data=body, headers=ntfy_headers, method="POST"), timeout=15)
+                      print(f"Notified: {app['name']} {tag}")
+                  except Exception as e:
+                      print(f"::warning::ntfy notification for {app['name']} failed: {e}")
           EOF
 
       - name: Commit apps.json if changed
