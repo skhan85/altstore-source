@@ -151,7 +151,8 @@ jobs:
           ntfy_url = os.environ.get("NTFY_URL", "").strip()
 
           def post_ntfy(title, body, click=None):
-              h = {"Title": title, "Tags": "iphone,arrow_down"}
+              # Cloudflare in front of ntfy refuses Python's default user agent (error 1010).
+              h = {"Title": title, "Tags": "iphone,arrow_down", "User-Agent": "curl/8.5.0"}
               if click:
                   h["Click"] = click
               token = os.environ.get("NTFY_TOKEN", "").strip()
