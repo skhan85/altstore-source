@@ -33,7 +33,7 @@ jobs:
           TEST_NOTIFY: ${{ inputs.test_notify }}
         run: |
           python3 - <<'EOF'
-          import json, os, urllib.request
+          import json, os, urllib.error, urllib.request
 
           # Apps installed through BariStore, which has no automatic updates: announce new builds.
           NOTIFY = {"Nuvio Mobile", "Khan Weather"}
@@ -165,6 +165,10 @@ jobs:
                   post_ntfy("KhanFliX update alerts: test",
                             "New iPhone and Khan Weather builds will arrive here as 'update ready'.")
                   print("Test notification sent.")
+              except urllib.error.HTTPError as e:
+                  detail = e.read()[:300].decode(errors="replace")
+                  print(f"::error::Test notification failed: {e} | server={e.headers.get('Server')} | {detail}")
+                  raise SystemExit(1)
               except Exception as e:
                   print(f"::error::Test notification failed: {e}")
                   raise SystemExit(1)
