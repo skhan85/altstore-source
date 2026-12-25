@@ -12,6 +12,13 @@
       "tintColor": "0A84FF",
       "versions": [
         {
+          "version": "build-619",
+          "date": "2026-12-25",
+          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-619/KhanWeather-build-619.ipa",
+          "size": 5311006,
+          "localizedDescription": "Build build-619\n\nUnsigned build of 5ec79871c3c93e65827c719eedfec58b6ac2150f. Sideload with Sideloadly or Impactor using your Apple ID."
+        },
+        {
           "version": "build-615",
           "date": "2026-12-25",
           "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-615/KhanWeather-build-615.ipa",
@@ -66,13 +73,6 @@
           "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-604/KhanWeather-build-604.ipa",
           "size": 5269896,
           "localizedDescription": "Build build-604\n\nUnsigned build of 93ba7c6a567715d319c9183b4fda556aa8393db2. Sideload with Sideloadly or Impactor using your Apple ID."
-        },
-        {
-          "version": "build-603",
-          "date": "2026-12-20",
-          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-603/KhanWeather-build-603.ipa",
-          "size": 5262669,
-          "localizedDescription": "Build build-603\n\nUnsigned build of 154cb3da177e436838d10048f7691a3a05100a91. Sideload with Sideloadly or Impactor using your Apple ID."
         }
       ]
     },
@@ -83,6 +83,13 @@
       "subtitle": "iOS streaming client",
       "tintColor": "5E5CE6",
       "versions": [
+        {
+          "version": "2026.12.25.2018",
+          "date": "2026-12-25",
+          "downloadURL": "https://github.com/skhan85/NuvioMobile/releases/download/v1.1.0-beta.10-infuse.54630d1.a4273ce/nuvio-1.1.0-beta.10-infuse-ios.ipa",
+          "size": 103499978,
+          "localizedDescription": "Build v1.1.0-beta.10-infuse.54630d1.a4273ce\n\nNuvioMobile-Enhanced enhanced@54630d1 (54630d1a7547a8654fa128508fbc53d74c1a5c6c) with fork patches:\n- 01-infuse-playback-and-subtitles.patch\n- 02-home-screen-and-rows.patch\n- 03-home-components.patch\n- 04-theme-style-and-home-settings.patch\n- 05-search-and-collections.patch\n- 06-detail-page.patch\n- 07-tmdb-lookups.patch\n- 08-tracking-and-watched-fixes.patch\n- 09-profiles.patch\n- 10-app-shell-and-settings.patch"
+        },
         {
           "version": "2026.12.25.0713",
           "date": "2026-12-25",
@@ -138,13 +145,6 @@
           "downloadURL": "https://github.com/skhan85/NuvioMobile/releases/download/v1.1.0-beta.9-infuse.c3774c2.22d0177/nuvio-1.1.0-beta.9-infuse-ios.ipa",
           "size": 103267607,
           "localizedDescription": "Build v1.1.0-beta.9-infuse.c3774c2.22d0177\n\nNuvioMobile-Enhanced enhanced@c3774c2 (c3774c21185e222c2eec52aa79dd06f89f7d44f4) with fork patches:\n- 01-infuse-playback-and-subtitles.patch\n- 02-home-screen-and-rows.patch\n- 03-home-components.patch\n- 04-theme-style-and-home-settings.patch\n- 05-search-and-collections.patch\n- 06-detail-page.patch\n- 07-tmdb-lookups.patch\n- 08-tracking-and-watched-fixes.patch\n- 09-profiles.patch\n- 10-app-shell-and-settings.patch"
-        },
-        {
-          "version": "2026.12.18.2131",
-          "date": "2026-12-18",
-          "downloadURL": "https://github.com/skhan85/NuvioMobile/releases/download/v1.1.0-beta.9-infuse.c3774c2.e41f7e8/nuvio-1.1.0-beta.9-infuse-ios.ipa",
-          "size": 103239985,
-          "localizedDescription": "Build v1.1.0-beta.9-infuse.c3774c2.e41f7e8\n\nNuvioMobile-Enhanced enhanced@c3774c2 (c3774c21185e222c2eec52aa79dd06f89f7d44f4) with fork patches:\n- 01-infuse-playback-and-subtitles.patch\n- 02-home-screen-and-rows.patch\n- 03-home-components.patch\n- 04-theme-style-and-home-settings.patch\n- 05-search-and-collections.patch\n- 06-detail-page.patch\n- 07-tmdb-lookups.patch\n- 08-tracking-and-watched-fixes.patch\n- 09-profiles.patch\n- 10-app-shell-and-settings.patch"
         }
       ]
     },
@@ -228,6 +228,13 @@
       "tintColor": "FF9F0A",
       "versions": [
         {
+          "version": "2026.12.25.2039",
+          "date": "2026-12-25",
+          "downloadURL": "https://github.com/skhan85/NuvioTV-Next-/releases/download/tvos-next-v0.3.1062.ee5fab9.ceed8f7/KhanFliX-NeXt-0.3.1062.ipa",
+          "size": 39280502,
+          "localizedDescription": "Build tvos-next-v0.3.1062.ee5fab9.ceed8f7\n\nKhanFliX NeXt build (upstream plus compile fixes in next-patches) from youngchris29-art/NuvioMobile@ee5fab99fa4b1d8881e6da4b5c6830d331751f7a (tvos-shared-extraction)."
+        },
+        {
           "version": "2026.12.25.1628",
           "date": "2026-12-25",
           "downloadURL": "https://github.com/skhan85/NuvioTV-Next-/releases/download/tvos-next-v0.3.1061.ee5fab9.22e7960/KhanFliX-NeXt-0.3.1061.ipa",
@@ -289,13 +296,6 @@
           "downloadURL": "https://github.com/skhan85/NuvioTV-Next-/releases/download/tvos-next-v0.3.1052.ac48efa.45f9206/KhanFliX-NeXt-0.3.1052.ipa",
           "size": 39287099,
           "localizedDescription": "Build tvos-next-v0.3.1052.ac48efa.45f9206\n\nKhanFliX NeXt build (upstream plus compile fixes in next-patches) from youngchris29-art/NuvioMobile@ac48efa8c58a0e6c766c44f6105ca73d736cdf4a (tvos-shared-extraction)."
-        },
-        {
-          "version": "2026.12.24.0414",
-          "date": "2026-12-24",
-          "downloadURL": "https://github.com/skhan85/NuvioTV-Next-/releases/download/tvos-next-v0.3.1050.ac48efa.c74a6fd/KhanFliX-NeXt-0.3.1050.ipa",
-          "size": 39236701,
-          "localizedDescription": "Build tvos-next-v0.3.1050.ac48efa.c74a6fd\n\nKhanFliX NeXt build (upstream plus compile fixes in next-patches) from youngchris29-art/NuvioMobile@ac48efa8c58a0e6c766c44f6105ca73d736cdf4a (tvos-shared-extraction)."
         }
       ]
     }
