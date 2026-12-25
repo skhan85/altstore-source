@@ -156,6 +156,13 @@
       "tintColor": "30D158",
       "versions": [
         {
+          "version": "2026.12.25.0028",
+          "date": "2026-12-25",
+          "downloadURL": "https://github.com/skhan85/NuvioTV/releases/download/tvos-bob-v3.6.0-fork.88a2a14.898d26a/NuvioTV-3.6.0-fork.ipa",
+          "size": 130866198,
+          "localizedDescription": "Build tvos-bob-v3.6.0-fork.88a2a14.898d26a\n\nNuvioTV built from bobsupra/NuvioTVOS@88a2a143951bbd13d8b903b2b40d6075233b58c7 (main) with fork patches:\n- 0001-infuse-and-player.patch\n- 0002-home-library-and-browse.patch\n- 0003-detail-page.patch\n- 0004-tmdb-and-built-in-key.patch\n- 0005-search.patch\n- 0006-profiles.patch\n- 0007-settings-screen.patch\n- 0008-sync-and-trakt.patch\n- 0009-appearance.patch"
+        },
+        {
           "version": "2026.12.24.1004",
           "date": "2026-12-24",
           "downloadURL": "https://github.com/skhan85/NuvioTV/releases/download/tvos-bob-v3.6.0-fork.2ec8aa7.761a23d/NuvioTV-3.6.0-fork.ipa",
@@ -210,13 +217,6 @@
           "downloadURL": "https://github.com/skhan85/NuvioTV/releases/download/tvos-bob-v3.6.0-fork.9eab23b.aad4c66/NuvioTV-3.6.0-fork.ipa",
           "size": 128793780,
           "localizedDescription": "Build tvos-bob-v3.6.0-fork.9eab23b.aad4c66\n\nNuvioTV built from bobsupra/NuvioTVOS@9eab23b3d871f83ffbdff0cc922804b05887399c (main) with fork patches:\n- 0001-infuse-and-player.patch\n- 0002-home-library-and-browse.patch\n- 0003-detail-page.patch\n- 0004-tmdb-and-built-in-key.patch\n- 0005-search.patch\n- 0006-profiles.patch\n- 0007-settings-screen.patch\n- 0008-sync-and-trakt.patch\n- 0009-appearance.patch"
-        },
-        {
-          "version": "2026.12.20.2054",
-          "date": "2026-12-20",
-          "downloadURL": "https://github.com/skhan85/NuvioTV/releases/download/tvos-bob-v3.5.9-fork.8562c28.25d3022/NuvioTV-3.5.9-fork.ipa",
-          "size": 128758481,
-          "localizedDescription": "Build tvos-bob-v3.5.9-fork.8562c28.25d3022\n\nNuvioTV built from bobsupra/NuvioTVOS@8562c28ce2fb3499b2d062e77a9fcdf01b1a2c07 (main) with fork patches:\n- 0001-infuse-and-player.patch\n- 0002-home-library-and-browse.patch\n- 0003-detail-page.patch\n- 0004-tmdb-and-built-in-key.patch\n- 0005-search.patch\n- 0006-profiles.patch\n- 0007-settings-screen.patch\n- 0008-sync-and-trakt.patch\n- 0009-appearance.patch"
         }
       ]
     },
@@ -227,6 +227,13 @@
       "subtitle": "tvOS Next build",
       "tintColor": "FF9F0A",
       "versions": [
+        {
+          "version": "2026.12.25.0518",
+          "date": "2026-12-25",
+          "downloadURL": "https://github.com/skhan85/NuvioTV-Next-/releases/download/tvos-next-v0.3.1053.25e47e0.cbea4ab/KhanFliX-NeXt-0.3.1053.ipa",
+          "size": 39307394,
+          "localizedDescription": "Build tvos-next-v0.3.1053.25e47e0.cbea4ab\n\nKhanFliX NeXt build (upstream plus compile fixes in next-patches) from youngchris29-art/NuvioMobile@25e47e090a7704b550807524e1d4490aad210d18 (tvos-shared-extraction)."
+        },
         {
           "version": "2026.12.24.0541",
           "date": "2026-12-24",
@@ -289,13 +296,6 @@
           "downloadURL": "https://github.com/skhan85/NuvioTV-Next-/releases/download/tvos-next-v0.3.1043.e2b67b6.0e9e7bd/KhanFliX-NeXt-0.3.1043.ipa",
           "size": 38940155,
           "localizedDescription": "Build tvos-next-v0.3.1043.e2b67b6.0e9e7bd\n\nKhanFliX NeXt build (upstream plus compile fixes in next-patches) from youngchris29-art/NuvioMobile@e2b67b6fae0adf354f4254d44042db72377f800f (tvos-shared-extraction)."
-        },
-        {
-          "version": "2026.12.18.0428",
-          "date": "2026-12-18",
-          "downloadURL": "https://github.com/skhan85/NuvioTV-Next-/releases/download/tvos-next-v0.3.1039.e2b67b6.c659ba4/KhanFliX-NeXt-0.3.1039.ipa",
-          "size": 38929779,
-          "localizedDescription": "Build tvos-next-v0.3.1039.e2b67b6.c659ba4\n\nKhanFliX NeXt build (upstream plus compile fixes in next-patches) from youngchris29-art/NuvioMobile@e2b67b6fae0adf354f4254d44042db72377f800f (tvos-shared-extraction)."
         }
       ]
     }
