@@ -228,6 +228,13 @@
       "tintColor": "FF9F0A",
       "versions": [
         {
+          "version": "2026.12.26.1620",
+          "date": "2026-12-26",
+          "downloadURL": "https://github.com/skhan85/NuvioTV-Next-/releases/download/tvos-next-v0.3.1063.ee5fab9.f591746/KhanFliX-NeXt-0.3.1063.ipa",
+          "size": 39283450,
+          "localizedDescription": "Build tvos-next-v0.3.1063.ee5fab9.f591746\n\nKhanFliX NeXt build (upstream plus compile fixes in next-patches) from youngchris29-art/NuvioMobile@ee5fab99fa4b1d8881e6da4b5c6830d331751f7a (tvos-shared-extraction)."
+        },
+        {
           "version": "2026.12.25.2039",
           "date": "2026-12-25",
           "downloadURL": "https://github.com/skhan85/NuvioTV-Next-/releases/download/tvos-next-v0.3.1062.ee5fab9.ceed8f7/KhanFliX-NeXt-0.3.1062.ipa",
@@ -289,13 +296,6 @@
           "downloadURL": "https://github.com/skhan85/NuvioTV-Next-/releases/download/tvos-next-v0.3.1053.25e47e0.cbea4ab/KhanFliX-NeXt-0.3.1053.ipa",
           "size": 39307394,
           "localizedDescription": "Build tvos-next-v0.3.1053.25e47e0.cbea4ab\n\nKhanFliX NeXt build (upstream plus compile fixes in next-patches) from youngchris29-art/NuvioMobile@25e47e090a7704b550807524e1d4490aad210d18 (tvos-shared-extraction)."
-        },
-        {
-          "version": "2026.12.24.0541",
-          "date": "2026-12-24",
-          "downloadURL": "https://github.com/skhan85/NuvioTV-Next-/releases/download/tvos-next-v0.3.1052.ac48efa.45f9206/KhanFliX-NeXt-0.3.1052.ipa",
-          "size": 39287099,
-          "localizedDescription": "Build tvos-next-v0.3.1052.ac48efa.45f9206\n\nKhanFliX NeXt build (upstream plus compile fixes in next-patches) from youngchris29-art/NuvioMobile@ac48efa8c58a0e6c766c44f6105ca73d736cdf4a (tvos-shared-extraction)."
         }
       ]
     }
