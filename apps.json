@@ -12,6 +12,13 @@
       "tintColor": "0A84FF",
       "versions": [
         {
+          "version": "build-637",
+          "date": "2026-12-27",
+          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-637/KhanWeather-build-637.ipa",
+          "size": 5408751,
+          "localizedDescription": "Build build-637\n\nUnsigned build of 2ed3217b51cf5f59b6c1c13e0bacf543f0349184. Sideload with Sideloadly or Impactor using your Apple ID."
+        },
+        {
           "version": "build-635",
           "date": "2026-12-27",
           "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-635/KhanWeather-build-635.ipa",
@@ -66,13 +73,6 @@
           "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-619/KhanWeather-build-619.ipa",
           "size": 5311006,
           "localizedDescription": "Build build-619\n\nUnsigned build of 5ec79871c3c93e65827c719eedfec58b6ac2150f. Sideload with Sideloadly or Impactor using your Apple ID."
-        },
-        {
-          "version": "build-615",
-          "date": "2026-12-25",
-          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-615/KhanWeather-build-615.ipa",
-          "size": 5277881,
-          "localizedDescription": "Build build-615\n\nUnsigned build of b85dc38e2e850eca4f74d44eebda4e7d9a2975eb. Sideload with Sideloadly or Impactor using your Apple ID."
         }
       ]
     },
