@@ -156,6 +156,13 @@
       "tintColor": "30D158",
       "versions": [
         {
+          "version": "2026.12.28.0326",
+          "date": "2026-12-28",
+          "downloadURL": "https://github.com/skhan85/NuvioTV/releases/download/tvos-bob-v3.6.1-fork.01adcf8.61c6a9a/NuvioTV-3.6.1-fork.ipa",
+          "size": 131603542,
+          "localizedDescription": "Build tvos-bob-v3.6.1-fork.01adcf8.61c6a9a\n\nNuvioTV built from bobsupra/NuvioTVOS@01adcf8d6716c69f57073076bfe636b78412c08e (main) with fork patches:\n- 0001-infuse-and-player.patch\n- 0002-home-library-and-browse.patch\n- 0003-detail-page.patch\n- 0004-tmdb-and-built-in-key.patch\n- 0005-search.patch\n- 0006-profiles.patch\n- 0007-settings-screen.patch\n- 0008-sync-and-trakt.patch\n- 0009-appearance.patch"
+        },
+        {
           "version": "2026.12.27.0156",
           "date": "2026-12-27",
           "downloadURL": "https://github.com/skhan85/NuvioTV/releases/download/tvos-bob-v3.6.1-fork.7292b3c.b992638/NuvioTV-3.6.1-fork.ipa",
@@ -210,13 +217,6 @@
           "downloadURL": "https://github.com/skhan85/NuvioTV/releases/download/tvos-bob-v3.6.0-fork.4344810.6d8bd85/NuvioTV-3.6.0-fork.ipa",
           "size": 129047132,
           "localizedDescription": "Build tvos-bob-v3.6.0-fork.4344810.6d8bd85\n\nNuvioTV built from bobsupra/NuvioTVOS@4344810e2ca79256a6c8215f6222842d0631ffbf (main) with fork patches:\n- 0001-infuse-and-player.patch\n- 0002-home-library-and-browse.patch\n- 0003-detail-page.patch\n- 0004-tmdb-and-built-in-key.patch\n- 0005-search.patch\n- 0006-profiles.patch\n- 0007-settings-screen.patch\n- 0008-sync-and-trakt.patch\n- 0009-appearance.patch"
-        },
-        {
-          "version": "2026.12.21.1520",
-          "date": "2026-12-21",
-          "downloadURL": "https://github.com/skhan85/NuvioTV/releases/download/tvos-bob-v3.6.0-fork.f3518d1.cf16e59/NuvioTV-3.6.0-fork.ipa",
-          "size": 128925731,
-          "localizedDescription": "Build tvos-bob-v3.6.0-fork.f3518d1.cf16e59\n\nNuvioTV built from bobsupra/NuvioTVOS@f3518d10cfa1a50e5a4485738d96b414ee301b2d (main) with fork patches:\n- 0001-infuse-and-player.patch\n- 0002-home-library-and-browse.patch\n- 0003-detail-page.patch\n- 0004-tmdb-and-built-in-key.patch\n- 0005-search.patch\n- 0006-profiles.patch\n- 0007-settings-screen.patch\n- 0008-sync-and-trakt.patch\n- 0009-appearance.patch"
         }
       ]
     },
