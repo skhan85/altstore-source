@@ -12,6 +12,20 @@
       "tintColor": "0A84FF",
       "versions": [
         {
+          "version": "build-643",
+          "date": "2026-12-27",
+          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-643/KhanWeather-build-643.ipa",
+          "size": 5417889,
+          "localizedDescription": "Build build-643\n\nUnsigned build of 118ffb7a053dd2248b5a03007ebed87543930c54. Sideload with Sideloadly or Impactor using your Apple ID."
+        },
+        {
+          "version": "build-642",
+          "date": "2026-12-27",
+          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-642/KhanWeather-build-642.ipa",
+          "size": 5411795,
+          "localizedDescription": "Build build-642\n\nUnsigned build of a695f4faa805cd931a15dc2756ec0d8abaac0551. Sideload with Sideloadly or Impactor using your Apple ID."
+        },
+        {
           "version": "build-637",
           "date": "2026-12-27",
           "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-637/KhanWeather-build-637.ipa",
@@ -59,20 +73,6 @@
           "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-625/KhanWeather-build-625.ipa",
           "size": 5333223,
           "localizedDescription": "Build build-625\n\nUnsigned build of 10e311b2d21e0e3c5a3e1a41b6fa9641936db0f3. Sideload with Sideloadly or Impactor using your Apple ID."
-        },
-        {
-          "version": "build-620",
-          "date": "2026-12-25",
-          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-620/KhanWeather-build-620.ipa",
-          "size": 5311554,
-          "localizedDescription": "Build build-620\n\nUnsigned build of b6fafea9edb3e1af596ebb161adc10da81e39829. Sideload with Sideloadly or Impactor using your Apple ID."
-        },
-        {
-          "version": "build-619",
-          "date": "2026-12-25",
-          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-619/KhanWeather-build-619.ipa",
-          "size": 5311006,
-          "localizedDescription": "Build build-619\n\nUnsigned build of 5ec79871c3c93e65827c719eedfec58b6ac2150f. Sideload with Sideloadly or Impactor using your Apple ID."
         }
       ]
     },
