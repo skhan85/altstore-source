@@ -12,6 +12,20 @@
       "tintColor": "0A84FF",
       "versions": [
         {
+          "version": "build-658",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-658/KhanWeather-build-658.ipa",
+          "size": 5549380,
+          "localizedDescription": "Build build-658\n\nUnsigned build of ee46836f324a77e35203bf5efb1ef3317f4abcf2. Sideload with Sideloadly or Impactor using your Apple ID."
+        },
+        {
+          "version": "build-657",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-657/KhanWeather-build-657.ipa",
+          "size": 5537136,
+          "localizedDescription": "Build build-657\n\nUnsigned build of 5e007960c9c57d45a60cd94f0e87157c41effb4f. Sideload with Sideloadly or Impactor using your Apple ID."
+        },
+        {
           "version": "build-656",
           "date": "2026-12-29",
           "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-656/KhanWeather-build-656.ipa",
@@ -59,20 +73,6 @@
           "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-637/KhanWeather-build-637.ipa",
           "size": 5408751,
           "localizedDescription": "Build build-637\n\nUnsigned build of 2ed3217b51cf5f59b6c1c13e0bacf543f0349184. Sideload with Sideloadly or Impactor using your Apple ID."
-        },
-        {
-          "version": "build-635",
-          "date": "2026-12-27",
-          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-635/KhanWeather-build-635.ipa",
-          "size": 5406628,
-          "localizedDescription": "Build build-635\n\nUnsigned build of 90fa4d74d0865e409efa7b7e936a7d7e573d8900. Sideload with Sideloadly or Impactor using your Apple ID."
-        },
-        {
-          "version": "build-633",
-          "date": "2026-12-26",
-          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-633/KhanWeather-build-633.ipa",
-          "size": 5379410,
-          "localizedDescription": "Build build-633\n\nUnsigned build of beb9ae0fdcce8c5b8b6b65096b7f52be79c1aa6d. Sideload with Sideloadly or Impactor using your Apple ID."
         }
       ]
     },
@@ -156,6 +156,13 @@
       "tintColor": "30D158",
       "versions": [
         {
+          "version": "2026.12.29.1510",
+          "date": "2026-12-29",
+          "downloadURL": "https://github.com/skhan85/NuvioTV/releases/download/tvos-bob-v3.6.1-fork.e44b671.d002905/NuvioTV-3.6.1-fork.ipa",
+          "size": 131658792,
+          "localizedDescription": "Build tvos-bob-v3.6.1-fork.e44b671.d002905\n\nNuvioTV built from bobsupra/NuvioTVOS@e44b67131c90168c5dccd3a7c2d08f74020f1c9c (main) with fork patches:\n- 0001-infuse-and-player.patch\n- 0002-home-library-and-browse.patch\n- 0003-detail-page.patch\n- 0004-tmdb-and-built-in-key.patch\n- 0005-search.patch\n- 0006-profiles.patch\n- 0007-settings-screen.patch\n- 0008-sync-and-trakt.patch\n- 0009-appearance.patch"
+        },
+        {
           "version": "2026.12.28.2238",
           "date": "2026-12-28",
           "downloadURL": "https://github.com/skhan85/NuvioTV/releases/download/tvos-bob-v3.6.1-fork.e44b671.4865baf/NuvioTV-3.6.1-fork.ipa",
@@ -217,13 +224,6 @@
           "downloadURL": "https://github.com/skhan85/NuvioTV/releases/download/tvos-bob-v3.6.0-fork.cc2dfd6.25735c7/NuvioTV-3.6.0-fork.ipa",
           "size": 130368544,
           "localizedDescription": "Build tvos-bob-v3.6.0-fork.cc2dfd6.25735c7\n\nNuvioTV built from bobsupra/NuvioTVOS@cc2dfd6dfd229a4802e35037fba260741c3c35a7 (main) with fork patches:\n- 0001-infuse-and-player.patch\n- 0002-home-library-and-browse.patch\n- 0003-detail-page.patch\n- 0004-tmdb-and-built-in-key.patch\n- 0005-search.patch\n- 0006-profiles.patch\n- 0007-settings-screen.patch\n- 0008-sync-and-trakt.patch\n- 0009-appearance.patch"
-        },
-        {
-          "version": "2026.12.23.0628",
-          "date": "2026-12-23",
-          "downloadURL": "https://github.com/skhan85/NuvioTV/releases/download/tvos-bob-v3.6.0-fork.884bec2.19c2409/NuvioTV-3.6.0-fork.ipa",
-          "size": 129943826,
-          "localizedDescription": "Build tvos-bob-v3.6.0-fork.884bec2.19c2409\n\nNuvioTV built from bobsupra/NuvioTVOS@884bec28c0963a691b0105aa04905d44d1fa2550 (main) with fork patches:\n- 0001-infuse-and-player.patch\n- 0002-home-library-and-browse.patch\n- 0003-detail-page.patch\n- 0004-tmdb-and-built-in-key.patch\n- 0005-search.patch\n- 0006-profiles.patch\n- 0007-settings-screen.patch\n- 0008-sync-and-trakt.patch\n- 0009-appearance.patch"
         }
       ]
     },
