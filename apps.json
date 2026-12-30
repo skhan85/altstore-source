@@ -84,6 +84,13 @@
       "tintColor": "5E5CE6",
       "versions": [
         {
+          "version": "2026.12.30.0501",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/skhan85/NuvioMobile/releases/download/v1.1.0-beta.13-infuse.5eae3f6.61f11de/nuvio-1.1.0-beta.13-infuse-ios.ipa",
+          "size": 104690561,
+          "localizedDescription": "Build v1.1.0-beta.13-infuse.5eae3f6.61f11de\n\nNuvioMobile-Enhanced enhanced@5eae3f6 (5eae3f613e39d39bb7716c9dcb8ce90bf5440576) with fork patches:\n- 01-infuse-playback-and-subtitles.patch\n- 02-home-screen-and-rows.patch\n- 03-home-components.patch\n- 04-theme-style-and-home-settings.patch\n- 05-search-and-collections.patch\n- 06-detail-page.patch\n- 07-tmdb-lookups.patch\n- 08-tracking-and-watched-fixes.patch\n- 09-profiles.patch\n- 10-app-shell-and-settings.patch"
+        },
+        {
           "version": "2026.12.29.0517",
           "date": "2026-12-29",
           "downloadURL": "https://github.com/skhan85/NuvioMobile/releases/download/v1.1.0-beta.12-infuse.c5dd4da.de1879b/nuvio-1.1.0-beta.12-infuse-ios.ipa",
@@ -138,13 +145,6 @@
           "downloadURL": "https://github.com/skhan85/NuvioMobile/releases/download/v1.1.0-beta.10-infuse.54630d1.31b737c/nuvio-1.1.0-beta.10-infuse-ios.ipa",
           "size": 103459002,
           "localizedDescription": "Build v1.1.0-beta.10-infuse.54630d1.31b737c\n\nNuvioMobile-Enhanced enhanced@54630d1 (54630d1a7547a8654fa128508fbc53d74c1a5c6c) with fork patches:\n- 01-infuse-playback-and-subtitles.patch\n- 02-home-screen-and-rows.patch\n- 03-home-components.patch\n- 04-theme-style-and-home-settings.patch\n- 05-search-and-collections.patch\n- 06-detail-page.patch\n- 07-tmdb-lookups.patch\n- 08-tracking-and-watched-fixes.patch\n- 09-profiles.patch\n- 10-app-shell-and-settings.patch"
-        },
-        {
-          "version": "2026.12.22.0714",
-          "date": "2026-12-22",
-          "downloadURL": "https://github.com/skhan85/NuvioMobile/releases/download/v1.1.0-beta.10-infuse.7cef726.4025967/nuvio-1.1.0-beta.10-infuse-ios.ipa",
-          "size": 103471900,
-          "localizedDescription": "Build v1.1.0-beta.10-infuse.7cef726.4025967\n\nNuvioMobile-Enhanced enhanced@7cef726 (7cef7266befe3758993bf0ea9d2641242545bec6) with fork patches:\n- 01-infuse-playback-and-subtitles.patch\n- 02-home-screen-and-rows.patch\n- 03-home-components.patch\n- 04-theme-style-and-home-settings.patch\n- 05-search-and-collections.patch\n- 06-detail-page.patch\n- 07-tmdb-lookups.patch\n- 08-tracking-and-watched-fixes.patch\n- 09-profiles.patch\n- 10-app-shell-and-settings.patch"
         }
       ]
     },
@@ -155,6 +155,13 @@
       "subtitle": "tvOS streaming client",
       "tintColor": "30D158",
       "versions": [
+        {
+          "version": "2026.12.30.0747",
+          "date": "2026-12-30",
+          "downloadURL": "https://github.com/skhan85/NuvioTV/releases/download/tvos-bob-v3.6.1-fork.c670e08.d9d01b1/NuvioTV-3.6.1-fork.ipa",
+          "size": 136087410,
+          "localizedDescription": "Build tvos-bob-v3.6.1-fork.c670e08.d9d01b1\n\nNuvioTV built from bobsupra/NuvioTVOS@c670e08abf8bd7f99ee9bcbbef145aaeb69a4e3f (main) with fork patches:\n- 0001-infuse-and-player.patch\n- 0002-home-library-and-browse.patch\n- 0003-detail-page.patch\n- 0004-tmdb-and-built-in-key.patch\n- 0005-search.patch\n- 0006-profiles.patch\n- 0007-settings-screen.patch\n- 0008-sync-and-trakt.patch\n- 0009-appearance.patch"
+        },
         {
           "version": "2026.12.29.1510",
           "date": "2026-12-29",
@@ -217,13 +224,6 @@
           "downloadURL": "https://github.com/skhan85/NuvioTV/releases/download/tvos-bob-v3.6.0-fork.2ec8aa7.761a23d/NuvioTV-3.6.0-fork.ipa",
           "size": 130398452,
           "localizedDescription": "Build tvos-bob-v3.6.0-fork.2ec8aa7.761a23d\n\nNuvioTV built from bobsupra/NuvioTVOS@2ec8aa71ad6db56690792400b625040edb5ca208 (main) with fork patches:\n- 0001-infuse-and-player.patch\n- 0002-home-library-and-browse.patch\n- 0003-detail-page.patch\n- 0004-tmdb-and-built-in-key.patch\n- 0005-search.patch\n- 0006-profiles.patch\n- 0007-settings-screen.patch\n- 0008-sync-and-trakt.patch\n- 0009-appearance.patch"
-        },
-        {
-          "version": "2026.12.23.2122",
-          "date": "2026-12-23",
-          "downloadURL": "https://github.com/skhan85/NuvioTV/releases/download/tvos-bob-v3.6.0-fork.cc2dfd6.25735c7/NuvioTV-3.6.0-fork.ipa",
-          "size": 130368544,
-          "localizedDescription": "Build tvos-bob-v3.6.0-fork.cc2dfd6.25735c7\n\nNuvioTV built from bobsupra/NuvioTVOS@cc2dfd6dfd229a4802e35037fba260741c3c35a7 (main) with fork patches:\n- 0001-infuse-and-player.patch\n- 0002-home-library-and-browse.patch\n- 0003-detail-page.patch\n- 0004-tmdb-and-built-in-key.patch\n- 0005-search.patch\n- 0006-profiles.patch\n- 0007-settings-screen.patch\n- 0008-sync-and-trakt.patch\n- 0009-appearance.patch"
         }
       ]
     },
