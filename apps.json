@@ -84,6 +84,13 @@
       "tintColor": "5E5CE6",
       "versions": [
         {
+          "version": "2026.12.31.2245",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/skhan85/NuvioMobile/releases/download/v1.1.0-beta.13-infuse.cb56588.d842d81/nuvio-1.1.0-beta.13-infuse-ios.ipa",
+          "size": 104879525,
+          "localizedDescription": "Build v1.1.0-beta.13-infuse.cb56588.d842d81\n\nNuvioMobile-Enhanced enhanced@cb56588 (cb565881e59ea8b144bb4e5a9be34c2659dc8167) with fork patches:\n- 01-infuse-playback-and-subtitles.patch\n- 02-home-screen-and-rows.patch\n- 03-home-components.patch\n- 04-theme-style-and-home-settings.patch\n- 05-search-and-collections.patch\n- 06-detail-page.patch\n- 07-tmdb-lookups.patch\n- 08-tracking-and-watched-fixes.patch\n- 09-profiles.patch\n- 10-app-shell-and-settings.patch"
+        },
+        {
           "version": "2026.12.31.0049",
           "date": "2026-12-31",
           "downloadURL": "https://github.com/skhan85/NuvioMobile/releases/download/v1.1.0-beta.13-infuse.0df8c33.26ed009/nuvio-1.1.0-beta.13-infuse-ios.ipa",
@@ -145,13 +152,6 @@
           "downloadURL": "https://github.com/skhan85/NuvioMobile/releases/download/v1.1.0-beta.10-infuse.54630d1.ed07ff5/nuvio-1.1.0-beta.10-infuse-ios.ipa",
           "size": 103459002,
           "localizedDescription": "Build v1.1.0-beta.10-infuse.54630d1.ed07ff5\n\nNuvioMobile-Enhanced enhanced@54630d1 (54630d1a7547a8654fa128508fbc53d74c1a5c6c) with fork patches:\n- 01-infuse-playback-and-subtitles.patch\n- 02-home-screen-and-rows.patch\n- 03-home-components.patch\n- 04-theme-style-and-home-settings.patch\n- 05-search-and-collections.patch\n- 06-detail-page.patch\n- 07-tmdb-lookups.patch\n- 08-tracking-and-watched-fixes.patch\n- 09-profiles.patch\n- 10-app-shell-and-settings.patch"
-        },
-        {
-          "version": "2026.12.23.0837",
-          "date": "2026-12-23",
-          "downloadURL": "https://github.com/skhan85/NuvioMobile/releases/download/v1.1.0-beta.10-infuse.54630d1.31b737c/nuvio-1.1.0-beta.10-infuse-ios.ipa",
-          "size": 103459002,
-          "localizedDescription": "Build v1.1.0-beta.10-infuse.54630d1.31b737c\n\nNuvioMobile-Enhanced enhanced@54630d1 (54630d1a7547a8654fa128508fbc53d74c1a5c6c) with fork patches:\n- 01-infuse-playback-and-subtitles.patch\n- 02-home-screen-and-rows.patch\n- 03-home-components.patch\n- 04-theme-style-and-home-settings.patch\n- 05-search-and-collections.patch\n- 06-detail-page.patch\n- 07-tmdb-lookups.patch\n- 08-tracking-and-watched-fixes.patch\n- 09-profiles.patch\n- 10-app-shell-and-settings.patch"
         }
       ]
     },
