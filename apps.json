@@ -12,6 +12,27 @@
       "tintColor": "0A84FF",
       "versions": [
         {
+          "version": "build-671",
+          "date": "2027-01-01",
+          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-671/KhanWeather-build-671.ipa",
+          "size": 5568174,
+          "localizedDescription": "Build build-671\n\nUnsigned build of 65b5a21282572265bb5d2794911fa4fe38a99a80. Sideload with Sideloadly or Impactor using your Apple ID."
+        },
+        {
+          "version": "build-667",
+          "date": "2027-01-01",
+          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-667/KhanWeather-build-667.ipa",
+          "size": 5552815,
+          "localizedDescription": "Build build-667\n\nUnsigned build of e9366a3f727ad469874a598f2085739ab73856c6. Sideload with Sideloadly or Impactor using your Apple ID."
+        },
+        {
+          "version": "build-666",
+          "date": "2027-01-01",
+          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-666/KhanWeather-build-666.ipa",
+          "size": 5552162,
+          "localizedDescription": "Build build-666\n\nUnsigned build of 69b572e63279573dc32f33bc116c505f8073de29. Sideload with Sideloadly or Impactor using your Apple ID."
+        },
+        {
           "version": "build-658",
           "date": "2026-12-29",
           "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-658/KhanWeather-build-658.ipa",
@@ -52,27 +73,6 @@
           "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-646/KhanWeather-build-646.ipa",
           "size": 5431165,
           "localizedDescription": "Build build-646\n\nUnsigned build of 44955f5b870eb36110abb835496872f392c266cd. Sideload with Sideloadly or Impactor using your Apple ID."
-        },
-        {
-          "version": "build-643",
-          "date": "2026-12-27",
-          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-643/KhanWeather-build-643.ipa",
-          "size": 5417889,
-          "localizedDescription": "Build build-643\n\nUnsigned build of 118ffb7a053dd2248b5a03007ebed87543930c54. Sideload with Sideloadly or Impactor using your Apple ID."
-        },
-        {
-          "version": "build-642",
-          "date": "2026-12-27",
-          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-642/KhanWeather-build-642.ipa",
-          "size": 5411795,
-          "localizedDescription": "Build build-642\n\nUnsigned build of a695f4faa805cd931a15dc2756ec0d8abaac0551. Sideload with Sideloadly or Impactor using your Apple ID."
-        },
-        {
-          "version": "build-637",
-          "date": "2026-12-27",
-          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-637/KhanWeather-build-637.ipa",
-          "size": 5408751,
-          "localizedDescription": "Build build-637\n\nUnsigned build of 2ed3217b51cf5f59b6c1c13e0bacf543f0349184. Sideload with Sideloadly or Impactor using your Apple ID."
         }
       ]
     },
@@ -242,6 +242,20 @@
       "tintColor": "FF9F0A",
       "versions": [
         {
+          "version": "2027.01.01.0353",
+          "date": "2027-01-01",
+          "downloadURL": "https://github.com/skhan85/NuvioTV-Next-/releases/download/tvos-next-v1.90.3.vatax.v1.0.90.429f92c/KhanFliX-NeXt-1.90.3.ipa",
+          "size": 43064985,
+          "localizedDescription": "Build tvos-next-v1.90.3.vatax.v1.0.90.429f92c\n\nKhanFliX NeXt on vatax3/NuvioTVOS v1.0.90 (plus vatax/patches and branding)."
+        },
+        {
+          "version": "2027.01.01.0343",
+          "date": "2027-01-01",
+          "downloadURL": "https://github.com/skhan85/NuvioTV-Next-/releases/download/tvos-next-v0.3.1069.9f1520e.28b195a/KhanFliX-NeXt-0.3.1069.ipa",
+          "size": 39328109,
+          "localizedDescription": "Build tvos-next-v0.3.1069.9f1520e.28b195a\n\nKhanFliX NeXt build (upstream plus compile fixes in next-patches) from youngchris29-art/NuvioMobile@9f1520e12e11bbe73d39e92e02e4343efec49ca2 (tvos-shared-extraction)."
+        },
+        {
           "version": "2026.12.31.1532",
           "date": "2026-12-31",
           "downloadURL": "https://github.com/skhan85/NuvioTV-Next-/releases/download/tvos-next-v0.3.1068.635800e.d133701/KhanFliX-NeXt-0.3.1068.ipa",
@@ -296,20 +310,6 @@
           "downloadURL": "https://github.com/skhan85/NuvioTV-Next-/releases/download/tvos-next-v0.3.1060.2db738a.da4af5c/KhanFliX-NeXt-0.3.1060.ipa",
           "size": 39266318,
           "localizedDescription": "Build tvos-next-v0.3.1060.2db738a.da4af5c\n\nKhanFliX NeXt build (upstream plus compile fixes in next-patches) from youngchris29-art/NuvioMobile@2db738a36417e925e2a95362f65e3c0056026ab1 (tvos-shared-extraction)."
-        },
-        {
-          "version": "2026.12.25.1442",
-          "date": "2026-12-25",
-          "downloadURL": "https://github.com/skhan85/NuvioTV-Next-/releases/download/tvos-next-v0.3.1058.2db738a.97b48b6/KhanFliX-NeXt-0.3.1058.ipa",
-          "size": 39263098,
-          "localizedDescription": "Build tvos-next-v0.3.1058.2db738a.97b48b6\n\nKhanFliX NeXt build (upstream plus compile fixes in next-patches) from youngchris29-art/NuvioMobile@2db738a36417e925e2a95362f65e3c0056026ab1 (tvos-shared-extraction)."
-        },
-        {
-          "version": "2026.12.25.0736",
-          "date": "2026-12-25",
-          "downloadURL": "https://github.com/skhan85/NuvioTV-Next-/releases/download/tvos-next-v0.3.1057.25e47e0.74e7f2a/KhanFliX-NeXt-0.3.1057.ipa",
-          "size": 39248376,
-          "localizedDescription": "Build tvos-next-v0.3.1057.25e47e0.74e7f2a\n\nKhanFliX NeXt build (upstream plus compile fixes in next-patches) from youngchris29-art/NuvioMobile@25e47e090a7704b550807524e1d4490aad210d18 (tvos-shared-extraction)."
         }
       ]
     }
