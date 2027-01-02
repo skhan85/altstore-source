@@ -12,18 +12,25 @@
       "tintColor": "0A84FF",
       "versions": [
         {
+          "version": "build-691",
+          "date": "2027-01-02",
+          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-691/KhanWeather-build-691.ipa",
+          "size": 5574106,
+          "localizedDescription": "Build build-691\n\nUnsigned build of ec908c3eaed107546db0e98dcd989f2ac30777ce. Sideload with Sideloadly or Impactor using your Apple ID."
+        },
+        {
+          "version": "2027.01.02.1231",
+          "date": "2027-01-02",
+          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/tvos-latest/KhanWeatherTV.ipa",
+          "size": 2754450,
+          "localizedDescription": "Build tvos-latest\n\nApple TV build 691 of ec908c3eaed107546db0e98dcd989f2ac30777ce. Unsigned; install with atvloadly using this link: https://github.com/skhan85/Khan-Weather/releases/download/tvos-latest/KhanWeatherTV.ipa"
+        },
+        {
           "version": "build-689",
           "date": "2027-01-02",
           "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-689/KhanWeather-build-689.ipa",
           "size": 5569760,
           "localizedDescription": "Build build-689\n\nUnsigned build of e4550b656ccd1fd791ed81a00068edcd38b4827c. Sideload with Sideloadly or Impactor using your Apple ID."
-        },
-        {
-          "version": "2027.01.02.0304",
-          "date": "2027-01-02",
-          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/tvos-latest/KhanWeatherTV.ipa",
-          "size": 2752952,
-          "localizedDescription": "Build tvos-latest\n\nApple TV build 689 of e4550b656ccd1fd791ed81a00068edcd38b4827c. Unsigned; install with atvloadly using this link: https://github.com/skhan85/Khan-Weather/releases/download/tvos-latest/KhanWeatherTV.ipa"
         },
         {
           "version": "build-686",
@@ -66,13 +73,6 @@
           "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-671/KhanWeather-build-671.ipa",
           "size": 5568174,
           "localizedDescription": "Build build-671\n\nUnsigned build of 65b5a21282572265bb5d2794911fa4fe38a99a80. Sideload with Sideloadly or Impactor using your Apple ID."
-        },
-        {
-          "version": "build-667",
-          "date": "2027-01-01",
-          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-667/KhanWeather-build-667.ipa",
-          "size": 5552815,
-          "localizedDescription": "Build build-667\n\nUnsigned build of e9366a3f727ad469874a598f2085739ab73856c6. Sideload with Sideloadly or Impactor using your Apple ID."
         }
       ]
     },
