@@ -12,6 +12,34 @@
       "tintColor": "0A84FF",
       "versions": [
         {
+          "version": "2027.01.02.0033",
+          "date": "2027-01-02",
+          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/tvos-latest/KhanWeatherTV.ipa",
+          "size": 2736773,
+          "localizedDescription": "Build tvos-latest\n\nApple TV build 680 of baf1596f8aacfec1b0a87a8b374212f9e6167d10. Unsigned; install with atvloadly using this link: https://github.com/skhan85/Khan-Weather/releases/download/tvos-latest/KhanWeatherTV.ipa"
+        },
+        {
+          "version": "build-680",
+          "date": "2027-01-02",
+          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-680/KhanWeather-build-680.ipa",
+          "size": 5569485,
+          "localizedDescription": "Build build-680\n\nUnsigned build of baf1596f8aacfec1b0a87a8b374212f9e6167d10. Sideload with Sideloadly or Impactor using your Apple ID."
+        },
+        {
+          "version": "build-679",
+          "date": "2027-01-02",
+          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-679/KhanWeather-build-679.ipa",
+          "size": 5569489,
+          "localizedDescription": "Build build-679\n\nUnsigned build of 2124f451a5c9b00b75777d0f6453096b46aeb3ef. Sideload with Sideloadly or Impactor using your Apple ID."
+        },
+        {
+          "version": "build-676",
+          "date": "2027-01-01",
+          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-676/KhanWeather-build-676.ipa",
+          "size": 5569487,
+          "localizedDescription": "Build build-676\n\nUnsigned build of e73f69077b389f1e72e4b480bbe2e04d4273b04a. Sideload with Sideloadly or Impactor using your Apple ID."
+        },
+        {
           "version": "build-671",
           "date": "2027-01-01",
           "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-671/KhanWeather-build-671.ipa",
@@ -45,34 +73,6 @@
           "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-657/KhanWeather-build-657.ipa",
           "size": 5537136,
           "localizedDescription": "Build build-657\n\nUnsigned build of 5e007960c9c57d45a60cd94f0e87157c41effb4f. Sideload with Sideloadly or Impactor using your Apple ID."
-        },
-        {
-          "version": "build-656",
-          "date": "2026-12-29",
-          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-656/KhanWeather-build-656.ipa",
-          "size": 5521588,
-          "localizedDescription": "Build build-656\n\nUnsigned build of b9eaa1d1fe4f0a0bf5177da4bfef8a183da1381a. Sideload with Sideloadly or Impactor using your Apple ID."
-        },
-        {
-          "version": "build-654",
-          "date": "2026-12-29",
-          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-654/KhanWeather-build-654.ipa",
-          "size": 5499403,
-          "localizedDescription": "Build build-654\n\nUnsigned build of 50c7c702438b9b7a9376c0d0d8ca3de45544cde6. Sideload with Sideloadly or Impactor using your Apple ID."
-        },
-        {
-          "version": "build-649",
-          "date": "2026-12-28",
-          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-649/KhanWeather-build-649.ipa",
-          "size": 5452010,
-          "localizedDescription": "Build build-649\n\nUnsigned build of a9a98bdfe760f6e26c49332c16b769417b3a59dc. Sideload with Sideloadly or Impactor using your Apple ID."
-        },
-        {
-          "version": "build-646",
-          "date": "2026-12-28",
-          "downloadURL": "https://github.com/skhan85/Khan-Weather/releases/download/build-646/KhanWeather-build-646.ipa",
-          "size": 5431165,
-          "localizedDescription": "Build build-646\n\nUnsigned build of 44955f5b870eb36110abb835496872f392c266cd. Sideload with Sideloadly or Impactor using your Apple ID."
         }
       ]
     },
@@ -163,6 +163,13 @@
       "tintColor": "30D158",
       "versions": [
         {
+          "version": "2027.01.01.1947",
+          "date": "2027-01-01",
+          "downloadURL": "https://github.com/skhan85/NuvioTV/releases/download/tvos-bob-v3.6.2-fork.b87d39a.adc2bf1/NuvioTV-3.6.2-fork.ipa",
+          "size": 136092424,
+          "localizedDescription": "Build tvos-bob-v3.6.2-fork.b87d39a.adc2bf1\n\nNuvioTV built from bobsupra/NuvioTVOS@b87d39a5a0649f4a96c743366c2f0a5eda05159d (main) with fork patches:\n- 0001-infuse-and-player.patch\n- 0002-home-library-and-browse.patch\n- 0003-detail-page.patch\n- 0004-tmdb-and-built-in-key.patch\n- 0005-search.patch\n- 0006-profiles.patch\n- 0007-settings-screen.patch\n- 0008-sync-and-trakt.patch\n- 0009-appearance.patch"
+        },
+        {
           "version": "2026.12.31.0009",
           "date": "2026-12-31",
           "downloadURL": "https://github.com/skhan85/NuvioTV/releases/download/tvos-bob-v3.6.2-fork.b87d39a.b24b0d8/NuvioTV-3.6.2-fork.ipa",
@@ -224,13 +231,6 @@
           "downloadURL": "https://github.com/skhan85/NuvioTV/releases/download/tvos-bob-v3.6.1-fork.2c41e4f.070c23c/NuvioTV-3.6.1-fork.ipa",
           "size": 131635703,
           "localizedDescription": "Build tvos-bob-v3.6.1-fork.2c41e4f.070c23c\n\nNuvioTV built from bobsupra/NuvioTVOS@2c41e4f4781ef5fdf384c87d43df97db43f16098 (main) with fork patches:\n- 0001-infuse-and-player.patch\n- 0002-home-library-and-browse.patch\n- 0003-detail-page.patch\n- 0004-tmdb-and-built-in-key.patch\n- 0005-search.patch\n- 0006-profiles.patch\n- 0007-settings-screen.patch\n- 0008-sync-and-trakt.patch\n- 0009-appearance.patch"
-        },
-        {
-          "version": "2026.12.25.0028",
-          "date": "2026-12-25",
-          "downloadURL": "https://github.com/skhan85/NuvioTV/releases/download/tvos-bob-v3.6.0-fork.88a2a14.898d26a/NuvioTV-3.6.0-fork.ipa",
-          "size": 130866198,
-          "localizedDescription": "Build tvos-bob-v3.6.0-fork.88a2a14.898d26a\n\nNuvioTV built from bobsupra/NuvioTVOS@88a2a143951bbd13d8b903b2b40d6075233b58c7 (main) with fork patches:\n- 0001-infuse-and-player.patch\n- 0002-home-library-and-browse.patch\n- 0003-detail-page.patch\n- 0004-tmdb-and-built-in-key.patch\n- 0005-search.patch\n- 0006-profiles.patch\n- 0007-settings-screen.patch\n- 0008-sync-and-trakt.patch\n- 0009-appearance.patch"
         }
       ]
     },
